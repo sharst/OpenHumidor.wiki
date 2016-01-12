@@ -23,8 +23,13 @@ RST |-  +| 5V
 
 ## Step 2: Prepare the programmer
 1.) Download and install the [Arduino IDE](https://www.arduino.cc/en/Main/Software), if you haven't done so.
+
 2.) Open the IDE, choose in Tools -> Board --> "Arduino Nano w/ ATMega328"
+
 3.) In Tools --> Programmer choose "AVR ISP"
+
 4.) Choose File --> Examples --> ArduinoISP
+
 5.) Upload the file by pressing the right arrow or by choosing File --> Upload
+
 6.) Congratulations, you are ready to use your programmer to flash firmware to your sensor boards!
