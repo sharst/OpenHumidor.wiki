@@ -32,4 +32,28 @@ RST |-  +| 5V
 
 5.) Upload the file by pressing the right arrow or by choosing File --> Upload
 
-6.) Congratulations, you are ready to use your programmer to flash firmware to your sensor boards!
+6.) Congratulations, your programmer is ready to flash firmware to your sensor boards!
+
+## Step 3: Get your software set up
+1.) Download the [arduino-tiny files](https://code.google.com/p/arduino-tiny/downloads/detail?name=arduino-tiny-0150-0020.zip)
+
+2.) In your arduino sketchbook directory (see File --> Preferences if unsure), create a new folder called "hardware" if it doesn't exist yet
+
+3.) From the downloaded archive extract the folder "tiny" into the newly created folder "hardware"
+
+4.) Close and reopen the Arduino IDE. Under Tools --> Board, there should now be an entry for Attiny84 @ 8MHz (internal oscillator). Select it. 
+
+5.) Connect your programmer via USB to your computer. Connect the programmer to the sensor board.
+
+6.) If this is the first time that this sensor is programmed, select Tools --> Burn Bootloader. Watch for any errors in the console.
+
+7.) You're now ready to flash firmware to your sensor boards.
+
+## Step 3: Get the arduino source files and program the board.
+1.) Clone the repository "OpenHumidor-Arduino" or download the contents as a zip. Place the folders within the repository into your sketchbook folder.
+
+2.) Restart the arduino IDE
+
+3.) Load one of the sketches and with programmer and sensor board connected, start the upload process. 
+
+4.) Congratulations! You have successfully updated the firmware on your sensor. 
