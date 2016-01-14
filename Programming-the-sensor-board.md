@@ -21,7 +21,7 @@ Luckily, you can easily build one yourself using an Arduino Nano, two capacitors
 GND |-  +| 5V
 RST |-  +| 5V
 
-![The finished programmer](https://github.com/sharst/OpenHumidor/blob/master/wiki_images/OH-programmer1.png)
+![The finished programmer](https://github.com/sharst/OpenHumidor/blob/master/wiki_images/OH-programmer1.jpg)
 
 ## Step 2: Prepare the programmer
 1.) Download and install the [Arduino IDE](https://www.arduino.cc/en/Main/Software), if you haven't done so.
