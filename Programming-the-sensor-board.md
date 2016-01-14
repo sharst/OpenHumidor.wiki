@@ -6,7 +6,7 @@ Luckily, you can easily build one yourself using an Arduino Nano, two capacitors
 
 2.) Plug the jumper wires on the ICSP socket of one of your sensors. Pay attention to the sketch and table relating to which wires go where. Wrap some adhesive tape around to fix the connectors in place even if you remove the cable. Now you can easily attach your programmer to any of the sensor PCBs. 
 
-![Closeup of ICSP pins](https://github.com/sharst/OpenHumidor/blob/master/OH-ICSP-description.png)
+![Closeup of ICSP pins](https://github.com/sharst/OpenHumidor/blob/master/wiki_images/OH-ICSP-description.png)
 
 | Arduino Pin   | ICSP Pin      | 
 | ------------- |-------------|
@@ -20,6 +20,8 @@ Luckily, you can easily build one yourself using an Arduino Nano, two capacitors
 3.) Additionally solder two capacitors to the Arduino (I've used 100uF Elkos because I had them lying around):
 GND |-  +| 5V
 RST |-  +| 5V
+
+![The finished programmer](https://github.com/sharst/OpenHumidor/blob/master/wiki_images/OH-programmer1.png)
 
 ## Step 2: Prepare the programmer
 1.) Download and install the [Arduino IDE](https://www.arduino.cc/en/Main/Software), if you haven't done so.
