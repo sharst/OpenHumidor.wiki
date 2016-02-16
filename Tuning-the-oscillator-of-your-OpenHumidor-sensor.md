@@ -9,7 +9,7 @@ If you have acquired a fully assembled board, it has already be tuned and the ca
 Buy a USB-to-TTL-adapter an attach it to the Sensor Board as described in the [Debugging Section]
 
 ## Step 2: Install the Arduino IDE and Attiny core
-If you haven't done so, install the Arduino IDE and build a programming device which will enable you to upload code to your OpenHumidor sensor board. The process is described in [programming your OpenHumidor board]
+If you haven't done so, install the Arduino IDE and build a programming device which will enable you to upload code to your OpenHumidor sensor board. The process is described in [Programming the sensor board]
 
 ## Step 3: Download TinyTuner
 TinyTuner is a helpful sketch which can be used to tune the Attiny's oscillator. Download the library from [here](https://code.google.com/archive/p/arduino-tiny/downloads?page=2) (file name TinyTuner-0003.zip) and place the folder TinyTuner inside your sketchbook/library folder. 
