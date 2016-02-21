@@ -19,9 +19,12 @@ In the Arduino IDE, browse to File --> Examples --> TinyTuner --> Interactive to
 
 ### Step 5: Run the tuning script
 If you haven't done so, clone the OpenHumidor python source files:
-    git clone https://github.com/sharst/OpenHumidor/
+
+`git clone https://github.com/sharst/OpenHumidor/`
+
 and run
-    python tuner.py
+
+`python tuner.py`
 
 The script should output messages that it has found your USB to TTL adapter and that it is tuning the oscillator. Once it has finished successfully, the script will stop.
 
