@@ -6,7 +6,7 @@ If you have acquired a fully assembled board, it has already be tuned and the ca
 * The sensor board doesn't transmit / receive any messages although the transfer LED (blue) is flashing
 
 ### Step 1: Attach serial debugger
-Buy a USB-to-TTL-adapter an attach it to the Sensor Board as described in the [Debugging Section]
+Buy a USB-to-TTL-adapter an attach it to the Sensor Board as described in the [debugging section](https://github.com/sharst/OpenHumidor/wiki/Displaying-debug-messages)
 
 ### Step 2: Install the Arduino IDE and Attiny core
 If you haven't done so, install the Arduino IDE and build a programming device which will enable you to upload code to your OpenHumidor sensor board. The process is described in [Programming the sensor board]
