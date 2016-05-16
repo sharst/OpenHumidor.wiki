@@ -1,5 +1,7 @@
 OpenHumidor uses a simple protocol to transfer information from a sensor to a receiver and the other way round. In normal use, the receiving board is always listening to incoming messages. Every few minutes, the sensor will wake up and send a message to the receiver. It will then go to listening mode and wait a few seconds for an answer. If it receives an answer or a timeout occurs, the sensor will power down again.
 
+If you're using the OpenHumidor board as a receiver, it will simply output the sensors' messages on the UART. If you want to respond to a message, you will first have to send the address of the recipient device to the UART, followed by the full base message. Once you have sent the 5-byte device address to the receiver board, it will go into transmitting mode and consequently transmit the 18-byte-long message that you transmit to the UART.
+
 All 2-byte values are MSB ints.
 
 ###Sensor --> Base
