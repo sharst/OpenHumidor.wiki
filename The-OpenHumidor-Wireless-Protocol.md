@@ -31,7 +31,7 @@ All 2-byte values are MSB unsigned integers.
     <td>0xCA</td>
     <td>0x55</td>
     <td colspan="5"> Module Address</td>
-    <td>Device Flags</td>
+    <td>Ignored</td>
     <td>Error Flags</td>
     <td colspan="2">Temperature</td>
     <td colspan="2">Humidity</td>
@@ -44,8 +44,8 @@ All 2-byte values are MSB unsigned integers.
 Explanation: 
 * 0-1: The first two bytes are always the same start bytes. 
 * 2-7: The address of the module that is sending this message (i.e. the reply-to-address)
-* 8: Device flags, showing which devices are currently connected to this sensor (currently not in use)
-* 9: Error flags, bit field with error codes from DHT22 sensor et al (see below)
+* 8: Ignored
+* 9: Error flags, bit field with error codes (see below)
 * 10-11: Humidity, coded as a 2byte MSB integer; eg. 0x1C 0x35 --> 7221 --> 72.21 %
 * 12-13: Temperature, coded as a 2byte MSB integer; same as above
 * 14-15: Supply voltage, coded as a 2byte MSB integer; 3467 --> 3.467V
@@ -78,8 +78,8 @@ Explanation:
   </tr>
   <tr>
     <td>0xCA</td>
-    <td>0x55</td>
-    <td>Device flags</td>
+    <td>0x56</td>
+    <td>Ignored</td>
     <td>Open Humidifier</td>
     <td>Start Fan</td>
     <td colspan="2">Pause duration</td>
@@ -90,7 +90,7 @@ Explanation:
 
 Explanation: 
 * 0-1: The first two bytes are always the same start bytes. 
-* 2: Set device flags (currently not used) used to tell the sensor which devices are attached to it
+* 2: Ignored
 * 3: Tell the sensor how much to open the humidifier (if attached)
 * 4: Tell the sensor whether to start the fan (0=OFF, 255=ON)
 * 5-6: How much time the sensor should go to sleep for before sending the next message, coded as a 2byte MSB integer. If the message gets lost, the sensor will sleep as long as the last time it went to sleep.
