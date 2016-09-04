@@ -31,14 +31,13 @@ All 2-byte values are MSB unsigned integers.
     <td>0xCA</td>
     <td>0x55</td>
     <td colspan="5"> Module Address</td>
-    <td>Error Flags</td>
     <td colspan="2">Temperature</td>
     <td colspan="2">Humidity</td>
     <td colspan="2">Supply voltage</td>
     <td>Signal Quality</td>
     <td colspan="2">Message ID</td>
-    <td>Signal Quality</td>
-    <td>Reserved</td>
+    <td>0xFF</td>
+    <td>0xFF</td>
   </tr>
 </table>
 
