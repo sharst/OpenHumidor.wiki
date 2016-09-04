@@ -31,26 +31,26 @@ All 2-byte values are MSB unsigned integers.
     <td>0xCA</td>
     <td>0x55</td>
     <td colspan="5"> Module Address</td>
-    <td>Ignored</td>
     <td>Error Flags</td>
     <td colspan="2">Temperature</td>
     <td colspan="2">Humidity</td>
     <td colspan="2">Supply voltage</td>
     <td>Signal Quality</td>
     <td colspan="2">Message ID</td>
+    <td>Signal Quality</td>
+    <td>Reserved</td>
   </tr>
 </table>
 
 Explanation: 
 * 0-1: The first two bytes are always the same start bytes. 
 * 2-7: The address of the module that is sending this message (i.e. the reply-to-address)
-* 8: Ignored
-* 9: Error flags, bit field with error codes (see below)
-* 10-11: Humidity, coded as a 2byte MSB integer; eg. 0x1C 0x35 --> 7221 --> 72.21 %
-* 12-13: Temperature, coded as a 2byte MSB integer; same as above
-* 14-15: Supply voltage, coded as a 2byte MSB integer; 3467 --> 3.467V
-* 16: Signal quality, from 0-255. Shows how often the NRF24L01 has attempted to send the message before it got through
-* 17-18: An increasing message ID. The receiver responds with the same message ID. Can be used to see if messages have been lost.
+* 8: Error flags, bit field with error codes (see below)
+* 9-10: Humidity, coded as a 2byte MSB integer; eg. 0x1C 0x35 --> 7221 --> 72.21 %
+* 11-12: Temperature, coded as a 2byte MSB integer; same as above
+* 13-14: Supply voltage, coded as a 2byte MSB integer; 3467 --> 3.467V
+* 15: Signal quality, from 0-255. Shows how often the NRF24L01 has attempted to send the message before it got through
+* 16-17: An increasing message ID. The receiver responds with the same message ID. Can be used to see if messages have been lost.
 
 
 ###Base --> Sensor
@@ -79,12 +79,11 @@ Explanation:
   <tr>
     <td>0xCA</td>
     <td>0x56</td>
-    <td>Ignored</td>
     <td>Open Humidifier</td>
     <td>Start Fan</td>
     <td colspan="2">Pause duration</td>
     <td colspan="2">Message ID</td>
-    <td colspan="9">0xFF (ignored)</td>
+    <td colspan="10">0xFF (ignored)</td>
   </tr>
 </table>
 
